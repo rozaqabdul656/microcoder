@@ -2,9 +2,11 @@
 
 A small, local coding-model research project built from scratch on Apple Silicon. The goal is to understand which parts of coding intelligence can be learned by a compact model, and which parts benefit from explicit, verifiable execution. Go is the initial target language.
 
-**Status (December 28, 2026): experimental.** The 40M-parameter model is not a general-purpose coding assistant. The latest prototype combines an optional neural planner with a bounded deterministic logic engine rather than relying on generated code alone.
+**Status (December 28, 2026): experimental, Basic curriculum in progress.** Microcoder is a 40M-parameter research model, not a general-purpose coding assistant. The current research prioritizes learned reasoning without a solver: parity, arithmetic, comparisons, and exact loop execution. The earlier hybrid prototype remains available as a separate, explicitly verified experiment.
 
-## Latest results
+[Current progress and measured limitations](docs/PROGRESS.md) · [Competency curriculum](docs/CURRICULUM.md)
+
+## Earlier research results
 
 | Experiment | Result | What it tells us |
 |---|---:|---|
@@ -88,12 +90,14 @@ docs/                experiment results and reproduction notes
 
 ## Next steps
 
-The [competency curriculum](docs/CURRICULUM.md) defines the level-by-level training roadmap and promotion gates, from basic control flow to independently verified software engineering tasks.
+The [competency curriculum](docs/CURRICULUM.md) defines the roadmap and promotion gates. Current focus:
 
-- Isolate the value of the neural planner against an identical symbolic-only control.
-- Expand logic coverage with independently verified problems and family-disjoint testing.
-- Improve problem understanding and algorithmic reasoning before adding more languages.
-- Track correctness, abstention, memory and latency rather than just loss. Extend to other languages only after measured Go improvements.
+- Programmatically verify arithmetic examples, remove conflicting labels and redundant examples, and keep held-out evaluation separate.
+- Learn comparison, decrement, modular arithmetic, and exact termination before composing longer programs.
+- Measure correct outputs on unseen inputs and distribution shifts, retaining previously learned skills.
+- Report negative results and memory usage; advance only when the competency gate passes.
+
+Modular learned weights, hybrid execution, and additional programming languages remain future research directions, not present capabilities.
 
 Microcoder is an AI-assisted personal research project directed by Abdul Rozaq. This release preserves the limitations and negative results as part of the research record.
 

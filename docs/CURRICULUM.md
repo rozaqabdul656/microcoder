@@ -15,3 +15,5 @@ Microcoder aims to develop a compact, locally runnable 40M-parameter coding mode
 ## Current stage
 
 **Basic (in progress).** The scalar odd/even, FizzBuzz and one-line asterisk exercises are the initial focus. Results are evaluated on unseen inputs and a separate distribution shift. A stage is not considered complete simply because the model can reproduce its pseudocode.
+
+See [measured milestones and current limitations](PROGRESS.md). Numerical comparison and counter transitions are assessed separately before advancing to complete loops.
