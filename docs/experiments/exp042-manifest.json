@@ -1,0 +1,58 @@
+{
+  "source": "https://huggingface.co/datasets/Salesforce/wikitext",
+  "revision": "00aa25585682d4957f9e86edc73f59be7419af99",
+  "license": "CC BY-SA 3.0; GFDL also noted by corpus source; Wikipedia contributors. Local experiment only, no publication. Original source README and attribution retained.",
+  "wiki": {
+    "val": {
+      "tokens": 149972,
+      "rows": 981,
+      "exact_duplicate_removed": 41,
+      "sensitive_line_removed": 0,
+      "unknown": 0,
+      "source_file": "validation-00000-of-00001.parquet",
+      "source_sha256": "a10eb5a42c4264c45dd38bfef4da6a74ddef5fc22cb419e1a89d54c4cc6d748f",
+      "sha256": "1972c82b6794caecfbbdfb104503ed8cf6bbd78f684de2e618a5b85bde89f949"
+    },
+    "test": {
+      "tokens": 149904,
+      "rows": 889,
+      "exact_duplicate_removed": 52,
+      "sensitive_line_removed": 0,
+      "unknown": 0,
+      "source_file": "test-00000-of-00001.parquet",
+      "source_sha256": "3ee89cd6a2ab912afd5d01e98867b46a67d9ec7a9eca0910e5e4c3cdd4cc1925",
+      "sha256": "1a851cbe5b767a8fee06adb72162ff23e303c22a8f88e1123b881c7c95b9d315"
+    },
+    "train": {
+      "tokens": 19999904,
+      "rows": 111017,
+      "exact_duplicate_removed": 15566,
+      "sensitive_line_removed": 127,
+      "unknown": 0,
+      "source_file": "train-00000-of-00002.parquet",
+      "source_sha256": "eda855422d336638fe4507fe7b7a7961f3f7b821a93306bab7b43578e243a2ca",
+      "sha256": "de1adecdfdf371d90ab3768302be96ec8e44f2c8dbc71baef2b75d7a66c32111"
+    }
+  },
+  "go": {
+    "train": {
+      "tokens": 70748479,
+      "novel_tokens": 56598788,
+      "code_replay_tokens": 7074859,
+      "docs_replay_tokens": 7074832,
+      "sha256": "d1ebe9dd944d2bdc61ae59c730d10c53ecc69f6aa3e298c4e3829130b913b9cd"
+    },
+    "val": {
+      "tokens": 249449,
+      "sha256": "95d633607588303dd798f26f6d3daea80fef091ad51f4c639fe8f640f976f0dc",
+      "module": "gonum.org/v1/plot@v0.17.0"
+    },
+    "test": {
+      "tokens": 249721,
+      "sha256": "4a6e944105a3562db70231412e40e280fc21e962bb782e3e500640c55744f9f7",
+      "module": "github.com/biogo/biogo@v1.0.4"
+    }
+  },
+  "tokenizer_sha256": "880c34755f04a2101920c4c50dce0fe525feec91486052566f4cb3f69b37d51f",
+  "split": "Official WikiText splits, exact normalized line dedup with holdouts first; train only first shard capped 20M BPE tokens; no semantic uniqueness claim. Existing Go train and independent module holdouts."
+}

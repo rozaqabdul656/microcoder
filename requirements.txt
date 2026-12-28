@@ -1,0 +1,6 @@
+mlx>=0.22
+tokenizers>=0.20
+transformers>=4.48
+datasets>=3.2
+numpy>=1.26
+ijson>=3.2
