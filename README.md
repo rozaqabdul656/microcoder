@@ -88,6 +88,8 @@ docs/                experiment results and reproduction notes
 
 ## Next steps
 
+The [competency curriculum](docs/CURRICULUM.md) defines the level-by-level training roadmap and promotion gates, from basic control flow to independently verified software engineering tasks.
+
 - Isolate the value of the neural planner against an identical symbolic-only control.
 - Expand logic coverage with independently verified problems and family-disjoint testing.
 - Improve problem understanding and algorithmic reasoning before adding more languages.
